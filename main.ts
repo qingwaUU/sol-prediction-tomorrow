@@ -105,7 +105,9 @@ import { mkdirSync, writeFileSync } from "node:fs";
 
 const ENTRY =
   "SOL closes December 5 at $66.94. " +
-  "The Dec 3 flush ran $71.53 to $62.35, the bounce topped at $69.90 and faded to ~$67, parked on the 50% retrace — the flush day's midpoint — and thin weekend books leave it there, wrong if $69.90 reclaims (then $70.50) or $66.59 breaks (then $65.85).";
+  "The Dec 3 flush ran $71.53 to $62.35, the bounce topped at $69.90 " +
+  "and faded to ~$67, parked on the 50% retrace — the flush day's midpoint — " +
+  "and thin weekend books leave it there, wrong if $69.90 reclaims (then $70.50) or $66.59 breaks (then $65.85).";
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", ENTRY, "utf8");
